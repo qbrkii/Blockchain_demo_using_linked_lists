@@ -1,0 +1,40 @@
+test_add_one_block (test_blockchain.TestAddingBlocks.test_add_one_block) ... ok
+test_add_several_blocks (test_blockchain.TestAddingBlocks.test_add_several_blocks) ... ok
+test_data_is_stripped (test_blockchain.TestAddingBlocks.test_data_is_stripped) ... ok
+test_empty_input_rejected (test_blockchain.TestAddingBlocks.test_empty_input_rejected) ... ok
+test_non_text_rejected (test_blockchain.TestAddingBlocks.test_non_text_rejected) ... ok
+test_predecessor_object_references (test_blockchain.TestAddingBlocks.test_predecessor_object_references) ... ok
+test_previous_hashes (test_blockchain.TestAddingBlocks.test_previous_hashes) ... ok
+test_genesis_fields (test_blockchain.TestGenesisOnlyChain.test_genesis_fields) ... ok
+test_genesis_only_chain_is_valid (test_blockchain.TestGenesisOnlyChain.test_genesis_only_chain_is_valid) ... ok
+test_genesis_only_display_does_not_crash (test_blockchain.TestGenesisOnlyChain.test_genesis_only_display_does_not_crash) ... ok
+test_hash_changes_when_data_changes (test_blockchain.TestHashing.test_hash_changes_when_data_changes) ... ok
+test_hash_is_deterministic (test_blockchain.TestHashing.test_hash_is_deterministic) ... ok
+test_hash_is_sha256_of_json_fields (test_blockchain.TestHashing.test_hash_is_sha256_of_json_fields) ... ok
+test_empty_block_data_via_menu (test_blockchain.TestMenu.test_empty_block_data_via_menu) ... ok
+test_eof_exits_cleanly (test_blockchain.TestMenu.test_eof_exits_cleanly) ... ok
+test_full_demo_flow (test_blockchain.TestMenu.test_full_demo_flow) ... ok
+test_invalid_menu_input_handled (test_blockchain.TestMenu.test_invalid_menu_input_handled) ... ok
+test_parse_menu_choice (test_blockchain.TestMenu.test_parse_menu_choice) ... ok
+test_tamper_menu_invalid_number (test_blockchain.TestMenu.test_tamper_menu_invalid_number) ... ok
+test_tamper_menu_with_no_blocks (test_blockchain.TestMenu.test_tamper_menu_with_no_blocks) ... ok
+test_reset_restores_valid_chain (test_blockchain.TestTamperAndReset.test_reset_restores_valid_chain) ... ok
+test_tamper_bad_index (test_blockchain.TestTamperAndReset.test_tamper_bad_index) ... ok
+test_tamper_does_not_recompute_hash (test_blockchain.TestTamperAndReset.test_tamper_does_not_recompute_hash) ... ok
+test_tamper_genesis_refused (test_blockchain.TestTamperAndReset.test_tamper_genesis_refused) ... ok
+test_altered_previous_hash_detected (test_blockchain.TestValidation.test_altered_previous_hash_detected) ... ok
+test_altered_stored_hash_detected (test_blockchain.TestValidation.test_altered_stored_hash_detected) ... ok
+test_broken_reference_cuts_off_genesis (test_blockchain.TestValidation.test_broken_reference_cuts_off_genesis) ... ok
+test_cycle_detected_without_infinite_loop (test_blockchain.TestValidation.test_cycle_detected_without_infinite_loop) ... ok
+test_empty_chain_does_not_crash (test_blockchain.TestValidation.test_empty_chain_does_not_crash) ... ok
+test_genesis_sentinel_changed_detected (test_blockchain.TestValidation.test_genesis_sentinel_changed_detected) ... ok
+test_genesis_with_predecessor_detected (test_blockchain.TestValidation.test_genesis_with_predecessor_detected) ... ok
+test_invalid_reference_detected (test_blockchain.TestValidation.test_invalid_reference_detected) ... ok
+test_recomputed_tampered_block_breaks_next_link (test_blockchain.TestValidation.test_recomputed_tampered_block_breaks_next_link) ... ok
+test_tampered_data_detected (test_blockchain.TestValidation.test_tampered_data_detected) ... ok
+test_valid_chain (test_blockchain.TestValidation.test_valid_chain) ... ok
+
+----------------------------------------------------------------------
+Ran 35 tests in 0.002s
+
+OK
